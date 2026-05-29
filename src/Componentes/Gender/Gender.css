@@ -1,0 +1,78 @@
+.gender {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.gender-mulher,
+.gender-homem {
+  flex: 1;
+  height: 600px; /* ← altura fixa igual à referência */
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* ← texto alinhado à esquerda */
+  padding: 60px 50px;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  align-items: center; /* ← centraliza horizontalmente */
+  text-align: center;  /* ← centraliza o texto */
+}
+
+.gender-mulher {
+  background-image: url('../Images/forGirl.png');
+}
+
+.gender-homem {
+  background-image: url('../Images/forBoys.png');
+}
+
+.gender-mulher::before,
+.gender-homem::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(rgba(0, 158, 96, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.gender-mulher h2,
+.gender-mulher p,
+.gender-mulher > *,
+.gender-homem h2,
+.gender-homem p,
+.gender-homem > * {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.gender-mulher h2,
+.gender-homem h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.gender-mulher p,
+.gender-homem p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 420px;
+}
+
+.gender-mulher button,
+.gender-homem button {
+  width: auto !important;
+  
+}
+
+.gender-mulher:hover,
+.gender-homem:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 0 3px #16a34a, 0 20px 40px rgba(0, 0, 0, 0.5);
+}

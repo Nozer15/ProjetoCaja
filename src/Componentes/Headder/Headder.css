@@ -1,0 +1,40 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+    background-color: transparent; /* ← transparente */
+    position: absolute;               /* ← fica fixo no topo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;                  /* ← fica acima de tudo */
+    box-sizing: border-box;
+}
+
+header img {
+    height: 70px;
+    width: 70px;
+}
+
+header div {
+    display: flex;
+    gap: 40px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header div a {
+    text-decoration: none; /* remove o underline */
+    color: #fff;
+    font-family: 'Arial', sans-serif; /* troca pela fonte que quiser */
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header div a:hover {
+    color: #4CAF50; /* cor verde no hover, igual ao botão */
+}

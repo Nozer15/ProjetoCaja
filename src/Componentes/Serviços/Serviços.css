@@ -1,0 +1,62 @@
+.servicos {
+    background-color: #0a0a0a;
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.servicos-header {
+    text-align: center;
+    max-width: 600px;
+}
+
+.servicos-header h2 {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.servicos-header p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.servicos-grid {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.servico-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    max-width: 220px;
+}
+
+/* deixa os ícones verdes */
+.servico-card img {
+    width: 80px;
+    height: 80px;
+    filter: invert(48%) sepia(79%) saturate(476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+}
+
+.servico-card h3 {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.servico-card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}

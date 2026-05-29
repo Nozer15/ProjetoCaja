@@ -1,0 +1,19 @@
+.botao{
+    text-decoration: none;
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 15px 44px;
+    background: rgb(0, 158, 96);
+    border-radius: 8px;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: 500ms ease-in-out;
+    cursor: pointer;
+}
+
+.botao:hover {
+    color: #000000;
+}
+
