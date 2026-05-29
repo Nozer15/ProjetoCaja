@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 import Headder from './Componentes/Headder/Headder';
 import Propaganda from './Componentes/Propaganda/Propaganda';
